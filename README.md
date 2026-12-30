@@ -1,9 +1,12 @@
 # eSheep
 
-A modern take on the classic desktop sheep. A small animated sheep wanders around your screen, bounces
-off the edges and other windows, and can be **grabbed and tossed** with the mouse. Electron and
-TypeScript, with a functional, fully tested core that also powers a
-[live demo you can try in your browser](https://milesburton.github.io/esheep/).
+A small animated sheep wanders around your screen, bounces off the edges and other windows, and can be
+**grabbed and tossed** with the mouse. Electron and TypeScript, with a functional, fully tested core
+that also powers a [live demo you can try in your browser](https://milesburton.github.io/esheep/).
+
+This is a **vibe recreation and homage** to the original eSheep desktop pet, which was available on
+Windows 95 and has since been ported to many operating systems. It aims to recapture the playful feel
+of that original project, not to be an official or exact port.
 
 <!-- metrics:start -->
 
@@ -94,6 +97,13 @@ windows and an optional second monitor. Grab the sheep, fling it, and watch it l
   unlock the pack's `petSide` behaviours. In the app this uses shared window positions.
 - Tray menu (Pause / Resume, Add / Remove sheep, Settings…, Quit), persisted preferences (speed,
   sound, pack, sheep count) and start-at-login.
+
+## Tech stack
+
+- **Desktop app:** Electron 45 and TypeScript 6
+- **Packaging:** electron-builder 26
+- **Tests:** Vitest (unit) and Playwright (end-to-end)
+- **Code quality:** ESLint and Prettier
 
 ## Run it
 
